@@ -667,6 +667,36 @@ main {
 }
 
 /* ==========================================================================
+   Active Navigation Link
+   ========================================================================== */
+.nav-link.active {
+  background-color: rgba(30, 70, 32, 0.08);
+  color: var(--primary-green-dark);
+}
+
+/* ==========================================================================
+   Event Archive List
+   ========================================================================== */
+.archive-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+.archive-item {
+  width: 100%;
+}
+
+.archive-meta {
+  font-weight: 600;
+  color: var(--accent-gold-text);
+  margin-bottom: 1.25rem;
+}
+
+/* ==========================================================================
    Reduced Motion Preference
    ========================================================================== */
 @media (prefers-reduced-motion: reduce) {
