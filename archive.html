@@ -1,119 +1,171 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Event Archive | Gather Catholic</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Event Archive | Gather Catholic — Diocese of Cleveland</title>
+  <meta name="description" content="Browse flyers and photos from previous Gather Catholic events for adults in their 30s and 40s across the Diocese of Cleveland.">
+
+  <!-- Google Font: Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="site-wrapper">
+    <!-- Accessible Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <header>
-    <div class="nav-container">
-      <a href="index.html" class="site-title">Gather</a>
-      <nav aria-label="Main navigation">
-        <a href="index.html">Upcoming Event</a>
-        <a href="archive.html" class="active">Event Archive</a>
-        <a href="index.html#contact">Contact Us</a>
-      </nav>
-    </div>
-  </header>
+    <!-- HEADER / NAVIGATION (matches index.html) -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="index.html" class="brand-logo" aria-label="Gather Catholic Home">
+          <img
+            src="https://gathercatholic.github.io/gather_logo.jpg"
+            alt="Gather Catholic"
+            width="340"
+            height="112"
+            onerror="this.src='https://placehold.co/680x224/FCFCF9/1E4620?text=Gather+Catholic'"
+          >
+        </a>
 
-  <main>
-    <section class="card">
-      <h2>Event Archive</h2>
-      <p>Browse flyers and photos from previous Gather events.</p>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-controls="primary-navigation"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="hamburger-line" aria-hidden="true"></span>
+          <span class="hamburger-line" aria-hidden="true"></span>
+          <span class="hamburger-line" aria-hidden="true"></span>
+        </button>
 
-      <ul class="archive-list">
-        <!-- Template Entry: Copy this <li> block to add new past events -->
-        <li class="archive-item">
-          <h3>Gather's Summit/Medina Kickoff Event + Collaboration with St. Augustine's Theology After Hours</h3>
-          <p class="archive-meta">December 3, 2026 &bull; Barberton, Ohio</p>
-          <div class="btn-group">
-            <!-- Update URLs with your actual archived ad and photo album links -->
-            <a href="gather_summit_medina_kickoff_20261203_v2.png" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-              View Event Ad
-            </a>
-            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              View Event Photos (Coming Soon)
-            </a>
+        <nav id="primary-navigation" class="primary-nav" aria-label="Main navigation">
+          <ul class="nav-list">
+            <li><a href="index.html#next-event" class="nav-link">Next Event</a></li>
+            <li><a href="archive.html" class="nav-link active" aria-current="page">Event Archive</a></li>
+            <li><a href="index.html#contact-us" class="nav-link nav-link-cta">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="section" aria-labelledby="archive-heading">
+        <div class="container">
+          <div class="section-header">
+            <h2 id="archive-heading" class="section-title">Event Archive</h2>
+            <p class="section-subtitle">
+              Browse flyers and photos from previous Gather events.
+            </p>
           </div>
-        </li>
-        <li class="archive-item">
-          <h3>Gather Kickoff Event</h3>
-          <p class="archive-meta">October 16, 2026 &bull; Parma, Ohio</p>
-          <div class="btn-group">
-            <!-- Update URLs with your actual archived ad and photo album links -->
-            <a href="gather_catholic_kickoff_rsvp_20261016.png" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-              View Event Ad
-            </a>
-            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              View Event Photos (Coming Soon)
-            </a>
-          </div>
-        </li>
 
-        <!-- When January 9, 2027 concludes, copy it here as an archived entry -->
-      </ul>
-    </section>
-  </main>
+          <ul class="archive-list">
+            <!-- Template Entry: Copy this <li> block to add new past events -->
+            <li class="archive-item event-info-card">
+              <h3 class="card-title">Gather's Summit/Medina Kickoff Event + Collaboration with St. Augustine's Theology After Hours</h3>
+              <p class="archive-meta card-text">December 3, 2026 &bull; Barberton, Ohio</p>
+              <div class="card-actions">
+                <!-- Update URLs with your actual archived ad and photo album links -->
+                <a href="gather_summit_medina_kickoff_20261203_v2.png" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  View Event Ad
+                </a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  View Event Photos (Coming Soon)
+                </a>
+              </div>
+            </li>
 
-        <footer id="contact" class="footer">
-            <div class="footer-left">
-                <img src="https://gathercatholic.github.io/gather_logo.jpg" alt="Gather Logo Footer" onerror="this.src='https://placehold.co/380x150/FCFCF9/1E4620?text=Gather+Logo'">
-            </div>
-            
-            <div class="footer-center">
-                <!-- Bible Icon SVG -->
-                <svg width="48" height="48" viewBox="0 0 24 24" fill="var(--primary-green)" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M21 4H7C5.89543 4 5 4.89543 5 6V18C5 19.1046 5.89543 20 7 20H21V4Z" opacity="0.2"/>
-                    <path d="M3 6C3 4.89543 3.89543 4 5 4H21V20H7C5.34315 20 4 18.6569 4 17V6H3Z" stroke="var(--primary-green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                    <path d="M7 4V20" stroke="var(--primary-green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M11 8H17" stroke="var(--primary-green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M14 6V11" stroke="var(--primary-green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                <div class="bible-verse">"For where two or three are gathered together in my name, there am I in the midst of them."<br>(Matthew 18:20, NABRE)</div>
-            </div>
-            
-            <div class="footer-right">
-                <a href="https://gathercatholic.github.io" class="social-link link-gold">
-                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM11 19.93C7.05 19.43 4 16.05 4 12C4 11.38 4.08 10.78 4.22 10.22L9 15V16C9 17.1 9.9 18 11 18V19.93ZM17.9 17.39C17.64 16.58 16.9 16 16 16H15V13C15 12.45 14.55 12 14 12H8V10H10C10.55 10 11 9.55 11 9V7H13C14.1 7 15 6.1 15 5V4.59C17.93 5.77 20 8.64 20 12C20 14.08 19.2 15.97 17.9 17.39Z"/></svg>
-                    https://gathercatholic.github.io
+            <li class="archive-item event-info-card">
+              <h3 class="card-title">Gather Kickoff Event</h3>
+              <p class="archive-meta card-text">October 16, 2026 &bull; Parma, Ohio</p>
+              <div class="card-actions">
+                <!-- Update URLs with your actual archived ad and photo album links -->
+                <a href="gather_catholic_kickoff_rsvp_20261016.png" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  View Event Ad
                 </a>
-                
-                <a href="https://www.instagram.com/gathercatholic" class="social-link">
-                    <!-- Instagram SVG -->
-                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm3.98-10.822a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
-                    </svg>
-                    @GatherCatholic
+                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  View Event Photos (Coming Soon)
                 </a>
-                
-                <a href="https://www.facebook.com/GatherCatholicCLE" class="social-link">
-                    <!-- Facebook SVG -->
-                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V7.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
-                    </svg>
-                    @GatherCatholicCLE
-                </a>
+              </div>
+            </li>
 
-                <a href="https://linktr.ee/gathercatholic" target="_blank" rel="noopener noreferrer" class="social-link">
-                    <!-- Linktree SVG -->
-                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M13.7364 5.85391L17.55 1.93056L19.7011 4.11663L15.636 8.11125H21.2273V11.1966H15.5678L19.7011 15.4237L17.55 17.5748L12 11.9566L6.45005 17.5748L4.29895 15.4237L8.43227 11.1966H2.77277V8.11125H8.36409L4.29895 4.11663L6.45005 1.93056L10.2636 5.85391V0H13.7364V5.85391ZM10.2636 15.2186H13.7364V24H10.2636V15.2186Z"/>
-                    </svg>
-                    linktr.ee/GatherCatholic
-                </a>
-                
-                <a href="mailto:GatherCatholic@protonmail.com" class="social-link">
-                    <!-- Email SVG -->
-                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 18H4V8L12 13L20 8V18ZM12 11L4 6H20L12 11Z"/>
-                    </svg>
-                    GatherCatholic@protonmail.com
-                </a>
-            </div>
-        </footer>
+            <!-- When January 9, 2027 concludes, copy it here as an archived entry -->
+          </ul>
+        </div>
+      </section>
+    </main>
 
+    <!-- FOOTER (matches index.html) -->
+    <footer id="contact" class="footer">
+      <div class="footer-left">
+        <img
+          src="https://gathercatholic.github.io/gather_logo.jpg"
+          alt="Gather Logo Footer"
+          loading="lazy"
+          onerror="this.src='https://placehold.co/560x240/FCFCF9/1E4620?text=Gather+Logo'"
+        >
+      </div>
+
+      <div class="footer-center">
+        <!-- Bible Icon SVG -->
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="var(--primary-green)" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M21 4H7C5.89543 4 5 4.89543 5 6V18C5 19.1046 5.89543 20 7 20H21V4Z" opacity="0.2"/>
+          <path d="M3 6C3 4.89543 3.89543 4 5 4H21V20H7C5.34315 20 4 18.6569 4 17V6H3Z" stroke="var(--primary-green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <path d="M7 4V20" stroke="var(--primary-green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M11 8H17" stroke="var(--primary-green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14 6V11" stroke="var(--primary-green)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="bible-verse">
+          "For where two or three are gathered together in my name, there am I in the midst of them."<br>(Matthew 18:20, NABRE)
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <a href="https://gathercatholic.github.io" class="social-link link-gold">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM11 19.93C7.05 19.43 4 16.05 4 12C4 11.38 4.08 10.78 4.22 10.22L9 15V16C9 17.1 9.9 18 11 18V19.93ZM17.9 17.39C17.64 16.58 16.9 16 16 16H15V13C15 12.45 14.55 12 14 12H8V10H10C10.55 10 11 9.55 11 9V7H13C14.1 7 15 6.1 15 5V4.59C17.93 5.77 20 8.64 20 12C20 14.08 19.2 15.97 17.9 17.39Z"/></svg>
+          https://gathercatholic.github.io
+        </a>
+
+        <a href="https://www.instagram.com/gathercatholic" class="social-link" target="_blank" rel="noopener noreferrer">
+          <!-- Instagram SVG -->
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm3.98-10.822a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+          @GatherCatholic
+        </a>
+
+        <a href="https://www.facebook.com/GatherCatholicCLE" class="social-link" target="_blank" rel="noopener noreferrer">
+          <!-- Facebook SVG -->
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V7.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+          </svg>
+          @GatherCatholicCLE
+        </a>
+
+        <a href="https://linktr.ee/gathercatholic" target="_blank" rel="noopener noreferrer" class="social-link">
+          <!-- Linktree SVG -->
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M13.7364 5.85391L17.55 1.93056L19.7011 4.11663L15.636 8.11125H21.2273V11.1966H15.5678L19.7011 15.4237L17.55 17.5748L12 11.9566L6.45005 17.5748L4.29895 15.4237L8.43227 11.1966H2.77277V8.11125H8.36409L4.29895 4.11663L6.45005 1.93056L10.2636 5.85391V0H13.7364V5.85391ZM10.2636 15.2186H13.7364V24H10.2636V15.2186Z"/>
+          </svg>
+          linktr.ee/GatherCatholic
+        </a>
+
+        <a href="mailto:GatherCatholic@protonmail.com" class="social-link">
+          <!-- Email SVG -->
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 18H4V8L12 13L20 8V18ZM12 11L4 6H20L12 11Z"/>
+          </svg>
+          GatherCatholic@protonmail.com
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
